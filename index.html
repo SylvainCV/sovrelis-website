@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sovrelis — Extensions B2B WordPress, WooCommerce &amp; Dolibarr</title>
+  <meta name="description" content="Sovrelis édite des extensions professionnelles souveraines pour WooCommerce et Dolibarr : abonnements SEPA conformes et pré-contrôle facturation 2027." />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-hover: #1e40af;
+      --border: #e2e8f0;
+      --accent-bg: #eff6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .brand span { color: var(--primary); }
+    .nav-links { display: flex; gap: 24px; font-size: 0.95rem; font-weight: 500; }
+    .hero {
+      padding: 72px 0 56px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-bg);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: clamp(2rem, 4vw, 2.85rem);
+      line-height: 1.18;
+      letter-spacing: -0.03em;
+      max-width: 780px;
+      margin: 0 auto 20px;
+    }
+    .hero p {
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 660px;
+      margin: 0 auto 32px;
+    }
+    .cta-group { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block;
+      padding: 13px 24px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.98rem;
+      transition: background 0.15s;
+    }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-primary:hover { background: var(--primary-hover); }
+    .btn-outline { background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+    .btn-outline:hover { background: #f1f5f9; }
+    section { padding: 56px 0; }
+    h2 { font-size: 1.75rem; margin-bottom: 12px; letter-spacing: -0.02em; }
+    .section-sub { color: var(--muted); margin-bottom: 36px; }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+    }
+    .card h3 { font-size: 1.15rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      align-items: stretch;
+    }
+    .price-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .price-card.featured {
+      border: 2px solid var(--primary);
+      box-shadow: 0 10px 25px -5px rgba(29, 78, 216, 0.1);
+    }
+    .price { font-size: 2.1rem; font-weight: 800; margin: 12px 0 4px; }
+    .price small { font-size: 0.95rem; font-weight: 500; color: var(--muted); }
+    ul.features { list-style: none; margin: 20px 0 28px; }
+    ul.features li {
+      padding: 7px 0;
+      font-size: 0.94rem;
+      color: var(--muted);
+      border-bottom: 1px solid #f1f5f9;
+    }
+    ul.features li::before { content: "✓ "; color: var(--primary); font-weight: 700; }
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 40px 0;
+      margin-top: 40px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    .legal { max-width: 820px; margin-top: 14px; line-height: 1.7; }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#" class="brand">Sovrelis<span>.</span></a>
+    <nav class="nav-links">
+      <a href="#fonctionnalites">Fonctionnalités</a>
+      <a href="#tarifs">Licences</a>
+      <a href="#mentions-legales">Mentions légales</a>
+      <a href="mailto:contact@sovrelis.fr">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <span class="badge">Éditeur logiciel B2B — France</span>
+      <h1>Automatisez vos abonnements SEPA sur WooCommerce sans usine à gaz</h1>
+      <p>
+        <strong>Sovrelis Subscriptions &amp; SEPA</strong> gère le prélèvement SEPA récurrent via Stripe,
+        la conformité des mandats français, le prorata au 1<sup>er</sup> du mois et les relances d'impayés — compatible HPOS natif.
+      </p>
+      <div class="cta-group">
+        <a href="#tarifs" class="btn btn-primary">Voir les licences Pro</a>
+        <a href="mailto:contact@sovrelis.fr?subject=Demande%20Sovrelis" class="btn btn-outline">Contacter le support</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="fonctionnalites">
+    <div class="container">
+      <h2>Conçu pour les marchands et agences WooCommerce</h2>
+      <p class="section-sub">Une architecture légère, sans override de templates et 100 % compatible High-Performance Order Storage (HPOS).</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>Filtrage SEPA strict &amp; anti-mélange</h3>
+          <p>Impose le prélèvement SEPA pour les abonnements tout en conservant la carte bancaire sur les achats ponctuels, avec protection contre les paniers mixtes.</p>
+        </div>
+        <div class="card">
+          <h3>Mandat SEPA conforme &amp; preuve HPOS</h3>
+          <p>Affichage des mentions légales du mandat récurrent au paiement (Block &amp; Classic Checkout) avec archivage horodaté du consentement et de l'IP.</p>
+        </div>
+        <div class="card">
+          <h3>Ancrage calendaire &amp; relances Pro</h3>
+          <p>Facturation alignée au 1<sup>er</sup> du mois avec prorata automatique, frais d'inscription, essais gratuits, relances d'impayés J+3/J+7 et portail client autonome.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tarifs">
+    <div class="container">
+      <h2>Tarifs simples et transparents</h2>
+      <p class="section-sub">Livraison numérique immédiate par e-mail avec clé de licence et mises à jour intégrées dans WordPress.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <div>
+            <strong>Version Free (GPLv3+)</strong>
+            <div class="price">0 € <small>/ illimité</small></div>
+            <ul class="features">
+              <li>Abonnements mensuels, hebdo et annuels</li>
+              <li>Filtrage strict Stripe SEPA vs CB</li>
+              <li>Protection panier anti-mélange</li>
+              <li>Mandat SEPA conforme &amp; résiliation client</li>
+            </ul>
+          </div>
+          <a href="mailto:contact@sovrelis.fr?subject=Telechargement%20Version%20Free" class="btn btn-outline" style="text-align:center;">Demander le package Free</a>
+        </div>
+
+        <div class="price-card featured">
+          <div>
+            <strong>Licence Pro — 1 Site</strong>
+            <div class="price">69 € HT <small>/ an</small></div>
+            <ul class="features">
+              <li>Ancrage au 1<sup>er</sup> du mois (avec/sans prorata)</li>
+              <li>Frais d'inscription &amp; périodes d'essai</li>
+              <li>Relances impayés J+3 / J+7 &amp; suspension auto</li>
+              <li>Portail client : pause, formule &amp; changement IBAN</li>
+            </ul>
+          </div>
+          <!-- Remplacez le href ci-dessous par votre Payment Link Stripe 69 EUR une fois cree -->
+          <a href="mailto:contact@sovrelis.fr?subject=Commande%20Licence%20Pro%201%20Site" class="btn btn-primary" style="text-align:center;">Commander — 1 Site</a>
+        </div>
+
+        <div class="price-card">
+          <div>
+            <strong>Licence Agence — 5 Sites</strong>
+            <div class="price">149 € HT <small>/ an</small></div>
+            <ul class="features">
+              <li>Toutes les fonctionnalités Pro incluses</li>
+              <li>Activation jusqu'à 5 boutiques clients</li>
+              <li>Mises à jour automatiques multi-sites</li>
+              <li>Support technique prioritaire par e-mail</li>
+            </ul>
+          </div>
+          <!-- Remplacez le href ci-dessous par votre Payment Link Stripe 149 EUR une fois cree -->
+          <a href="mailto:contact@sovrelis.fr?subject=Commande%20Licence%20Agence%205%20Sites" class="btn btn-outline" style="text-align:center;">Commander — 5 Sites</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="mentions-legales">
+  <div class="container">
+    <strong>Sovrelis — Édition logicielle B2B</strong>
+    <div class="legal">
+      Éditeur : Sylvain Caster-Vasseur (Entreprise Individuelle — activité d'édition logicielle Sovrelis, en cours d'immatriculation au RNE).<br />
+      Adresse : 8 rue du Général Kléber, 33130 Bègles, France — Contact : <a href="mailto:contact@sovrelis.fr">contact@sovrelis.fr</a>.<br />
+      Hébergement du site vitrine : GitHub Pages (GitHub, Inc.) — Infrastructure API &amp; stockage souverain : Scaleway SAS (Paris, France).<br />
+      Données personnelles : aucune donnée bancaire ni IBAN n'est stockée sur nos serveurs ; les paiements sont traités de manière sécurisée par Stripe.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
